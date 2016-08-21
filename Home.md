@@ -1,7 +1,5 @@
 # Socket documentation
 
-## Starting
-
 ### bot_initialized
 
 Bot is ready. Send user info and initial position. 
